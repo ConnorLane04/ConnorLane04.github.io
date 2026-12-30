@@ -151,10 +151,10 @@ That was a lot of yapping, but what will we need to do our proof of BSD? Not muc
 
 The resulting theory of ultraprime cohomology is as simple as, if not simpler than, regular primes. All of these groups act basically the same as their finite prime counterparts, with the simplification that nonconstant ultraprimes act as if they have residue characteristic $0$. So there's no wild ramification to worry about there! Moreover, there are way more ultraprimes than there are classical primes. This makes this machinery extremely useful for cases where we need to find primes with controlled behavior, which is exactly the way we will use them in our proof of BSD.
 
-- [Swe21] Sweeting, Naomi. "Kolyvagin’s conjecture and higher congruences of modular forms” (2021)
+- [Ang27] this isn't actually online yet but he explained it at a conference. He said he has plans to post a preprint soon
+- [LZ26] Loeffler, David and Zerbes, Sarah. "Ultra-Kolyvagin systems and non-ordinary Selmer groups". (2025)
 - [Sch18] Scholze, Peter. "On the p-adic cohomology of the Lubin-Tate tower" Ann. Sci. Ec. Norm. Super. (2018)
-- [LZ26] Loeffler, David and Zerbes, Sarah. "Ultra-Kolyvagin systems and non-ordinary Selmer groups" (2025)
-- [Ang27] this isn't actually online yet but he explained it at a conference
+- [Swe21] Sweeting, Naomi. "Kolyvagin’s conjecture and higher congruences of modular forms”. (2021)
 
 [^1]: you can tell I didn't use AI to write this because they won't let you ask about elliptic curves
 
