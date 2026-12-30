@@ -26,7 +26,7 @@ The coming sequels are likely going to be a pt. 2 on Selmer groups and a pt. 3 o
  2. If $S,T\in \mathcal{U}$, then $S\cap T\in \mathcal{U}$.
  3. For any $S\subseteq \mathbb{N}$, exactly one of $S$ and $\mathbb{N}\setminus S$ is in $\mathcal{U}$.
 
-Intuitively, you should think of an ultrafilter as being a list of "big" subsets of $\mathbb{N}$. Another definition, which may make this perspective more transparent, is that its a measure on $\mathbb{N}$ that takes values in $\{0,1\}$, except it only needs to be finitely additive instead of countably additive. Because of this, we say that something indexed by natural numbers happens $\mathcal{U}$-almost-always if it happens for a subset of $\mathbb{N}$ thats in $\mathcal{U}$. We also sometimes call sets in $\mathcal{U}$ "$\mathcal{U}$-big" and sets outside of $\mathcal{U}$ "$\mathcal{U}$-small"
+Intuitively, you should think of an ultrafilter as being a list of "big" subsets of $\mathbb{N}$. Another definition, which may make this perspective more transparent, is that its a measure on $\mathbb{N}$ that takes values in $$\{0,1\}$$, except it only needs to be finitely additive instead of countably additive. Because of this, we say that something indexed by natural numbers happens $\mathcal{U}$-almost-always if it happens for a subset of $\mathbb{N}$ thats in $\mathcal{U}$. We also sometimes call sets in $\mathcal{U}$ "$\mathcal{U}$-big" and sets outside of $\mathcal{U}$ "$\mathcal{U}$-small"
 
 **Example**: choose $a\in \mathbb{N}$. Then there is an ultrafilter $\mathcal{U}_a$, called the principle ultrafilter for $a$, given by
 
@@ -43,18 +43,20 @@ From now on, every ultrafilter we work with will be a nonprincipal ultrafilter.
 ## Ultraproducts
 
 Ultrafilters allow us to make quite a general construction called an ultraproduct. Say we have an countably infinite family of sets $S_0,S_1,\dots$. Then their ultraproduct is written
+
 $$\prod_{i=0}^\infty S_i /\mathcal{U}$$
-This is a quotient of $\prod_{i=0}^\infty S_i$ by the equivalence relation that $(s_0,s_1,\dots)\sim_{\mathcal{U}}(t_0,t_1,\dots)$ if the set $\{i|s_i=t_i\}$ is in $\mathcal{U}$.
+
+This is a quotient of $\prod_{i=0}^\infty S_i$ by the equivalence relation that $(s_0,s_1,\dots)\sim_{\mathcal{U}}(t_0,t_1,\dots)$ if the set $$\{i|s_i=t_i\}$$ is in $\mathcal{U}$.
 
 We give some examples of how ultraproducts behave. All of these are special cases of Łoś's theorem, but we won't need it's full statement for where we're going.
 
 **Example 1:** If every set $S_i$ is the same *finite* set, say $S_i=S$, then $\prod S_i/\mathcal{U}=S$.
 
-*Proof.* We define a map $\varphi: \prod S_i/\mathcal{U} \to S$ as follows. Suppose $S=\{a_1,\dots a_n\}$, and let $s=(s_0,s_1,\dots)\in \prod S_i/\mathcal{U}$. Define $X_j=\{i:s_i=a_j\}$. Then the $X_j$ are disjoint and $\bigcup_{j=1}^n X_j=\mathbb{N}$. It follows by the ultrafilter property that exactly one of the $X_j$s are in $\mathcal{U}$: if two of them were in $\mathcal{U}$, then their intersection $\varnothing$ would be in $\mathcal{U}$, which is not allowed. If none of them were in $\mathcal{U}$, then their *finite* union $\mathbb{N}$ would not be in $\mathcal{U}$, which is also not allowed. Say $X_m\in \mathcal{U}$. Then we set $\varphi(s)=a_m$. We can check that the inverse to this map is the diagonal $a_j \mapsto (a_j,a_j,\dots)$, so $\varphi$ is a bijection. $\square$
+*Proof.* We define a map $\varphi: \prod S_i/\mathcal{U} \to S$ as follows. Suppose $$S=\{a_1,\dots a_n\}$$, and let $s=(s_0,s_1,\dots)\in \prod S_i/\mathcal{U}$. Define $$X_j=\{i:s_i=a_j\}$$. Then the $X_j$ are disjoint and $\bigcup_{j=1}^n X_j=\mathbb{N}$. It follows by the ultrafilter property that exactly one of the $X_j$s are in $\mathcal{U}$: if two of them were in $\mathcal{U}$, then their intersection $\varnothing$ would be in $\mathcal{U}$, which is not allowed. If none of them were in $\mathcal{U}$, then their *finite* union $\mathbb{N}$ would not be in $\mathcal{U}$, which is also not allowed. Say $X_m\in \mathcal{U}$. Then we set $\varphi(s)=a_m$. We can check that the inverse to this map is the diagonal $a_j \mapsto (a_j,a_j,\dots)$, so $\varphi$ is a bijection. $\square$
 
 **Example 2:** If $G_i$ is a family of groups, then $\prod G_i/\mathcal{U}$ is a group.
 
-*Proof.* We know that their regular product $\prod G_i$ is a group, so it suffices to check that the set $$\[1\]\_{\mathcal{U}}=\{g=(g_0,g_1,\dots)\in \prod G_i:g\sim_{\mathcal{U}} (1,1,\dots) \}$$ is a normal subgroup. By definition, $[1]$ is the set of elements $(g_0,g_1,\dots)$ of $\prod G_i$ such that $g_i=1$ $\mathcal{U}$-almost-always. Clearly $1\in [1]$, and if we have $g,h\in [1]$, then $g_i=1$ $\mathcal{U}$-almost-always and $h_i=1$ $\mathcal{U}$-almost always, so the intersection of these sets, $\{i:g_i=h_i=1\}$ is also in $\mathcal{U}$. The set $\{i:g_ih_i=1\}$ contains this set, so therefore is also in $\mathcal{U}$, and therefore is in $\mathcal{U}$, so $gh\in [1]$. We leave checking normality as an exercise. $\square$
+*Proof.* We know that their regular product $\prod G_i$ is a group, so it suffices to check that the set $$[1]_{\mathcal{U}}=\{g=(g_0,g_1,\dots)\in \prod G_i:g\sim_{\mathcal{U}} (1,1,\dots) \}$$ is a normal subgroup. By definition, $[1]$ is the set of elements $(g_0,g_1,\dots)$ of $\prod G_i$ such that $g_i=1$ $\mathcal{U}$-almost-always. Clearly $1\in [1]$, and if we have $g,h\in [1]$, then $g_i=1$ $\mathcal{U}$-almost-always and $h_i=1$ $\mathcal{U}$-almost always, so the intersection of these sets, $$\{i:g_i=h_i=1\}$$ is also in $\mathcal{U}$. The set $$\{i:g_ih_i=1\}$$ contains this set, so therefore is also in $\mathcal{U}$, and therefore is in $\mathcal{U}$, so $gh\in [1]$. We leave checking normality as an exercise. $\square$
 
 **Example 3:** If $S_i$ and $T_i$ are collections of sets and $S_i=T_i$ $\mathcal{U}$-almost-always, then $\prod S_i/\mathcal{U}=\prod T_i/\mathcal{U}$.
 
@@ -80,7 +82,7 @@ $$M_K:= \prod V_K/\mathcal{U}.$$
 
 There are two types of ultraprimes: constant ultraprimes and nonconstant ultraprimes. Constant ultraprimes are primes in the image of the diagonal embedding $V_K \to M_K$. So if $p$ is a prime, then $\mathsf{p}=(p,p,p,p,p,\dots)$ is an ultraprime. More interesting are the nonconstant ultraprimes. For example, $\mathsf{q}=(2,3,5,7,\dots)$ cannot be in the image of the diagonal embedding, because $\mathsf{q}$ only agrees with a constant ultraprime in one entry, and finite sets are never $\mathcal{U}$-big. The constant ultraprimes should be thought of as a copy of $V_K$ in $M_K$, whereas the nonconstant ultraprimes are the new stuff.
 
-We can say an ultraprime $\mathsf{q}=(q_0,q_1,\dots)$ is Archimedean if $q_i$ is Archimedean for $\mathcal{U}$-almost-every $i$. And we can actually prove that all Archimedean ultraprimes are constant ultraprimes. If $v_1,\dots,v_{r+s}$ is the set of all Archimedean primes of $K$, then if an ultraprime is archimedean we can define sets $X_j=\{i\in \mathbb{N}:q_i=v_j\}$. Then $\bigcup X_j\in \mathcal{U}$, so some $X_j\in \mathcal{U}$, say $X_m$, and therefore $\mathsf{q}\sim_{\mathcal{U}}(v_m,v_m,\dots)$.
+We can say an ultraprime $\mathsf{q}=(q_0,q_1,\dots)$ is Archimedean if $q_i$ is Archimedean for $\mathcal{U}$-almost-every $i$. And we can actually prove that all Archimedean ultraprimes are constant ultraprimes. If $v_1,\dots,v_{r+s}$ is the set of all Archimedean primes of $K$, then if an ultraprime is archimedean we can define sets $$X_j=\{i\in \mathbb{N}:q_i=v_j\}$$. Then $\bigcup X_j\in \mathcal{U}$, so some $X_j\in \mathcal{U}$, say $X_m$, and therefore $\mathsf{q}\sim_{\mathcal{U}}(v_m,v_m,\dots)$.
 
 Another basic definition we can give is the residue field of an ultraprime. Say $\mathsf{q}$ is a nonarchimedean ultraprime. Then the set of $i$ with $q_i$ Archimedean is finite, so it is equivalent to a sequence $(\tilde{q}_0,\tilde{q}_1,\dots)$ containing no Archimedean primes, so we'll just assume $q_i$ is such a sequence. Then define 
 $$\mathbb{F}_{\mathsf q}=\prod \mathbb{F}_{q_i}/\mathcal{U}.$$
