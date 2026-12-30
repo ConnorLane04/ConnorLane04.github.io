@@ -56,9 +56,9 @@ We give some examples of how ultraproducts behave. All of these are special case
 
 **Example 3:** If $S_i$ and $T_i$ are collections of sets and $S_i=T_i$ $\mathcal{U}$-almost-always, then $\prod S_i/\mathcal{U}=\prod T_i/\mathcal{U}$.
 
-*Proof.* For each $j$ such that $S_j\neq T_j$, fix $t_j^*\in T_j$. Then define $\varphi:\prod S_i/\mathcal{U}\to \prod T_i/\mathcal{U}$ by
-$$\varphi(s_0,s_1,\dots)=\left(\begin{cases}s_i & S_i=T_i \\ t_i^* & S_i\neq T_i \end{cases}\right)_{i\in \mathbb{N}}$$
-and one defines an inverse $\varphi^{-1}$ similarly by choosing $s_j^*\in S_j$ when $T_j\neq S_j$. One checks that these are inverses as the $i$th index of $\varphi^{-1}(\varphi(s))$ is equal to the $i$th index of $s$ as long as $S_i=T_i$, which is true $\mathcal{U}$-almost-always, so these elements are equivalent under $\sim_{\mathcal{U}}$. $\square$
+*Proof.* For each $j$ such that $S_j\neq T_j$, fix $t_j^\ast\in T_j$. Then define $\varphi:\prod S_i/\mathcal{U}\to \prod T_i/\mathcal{U}$ by
+$$\varphi(s_0,s_1,\dots)=\left(\begin{cases}s_i & S_i=T_i \\ t_i^\ast & S_i\neq T_i \end{cases}\right)_{i\in \mathbb{N}}$$
+and one defines an inverse $\varphi^{-1}$ similarly by choosing $s_j^\ast \in S_j$ when $T_j\neq S_j$. One checks that these are inverses as the $i$th index of $\varphi^{-1}(\varphi(s))$ is equal to the $i$th index of $s$ as long as $S_i=T_i$, which is true $\mathcal{U}$-almost-always, so these elements are equivalent under $\sim_{\mathcal{U}}$. $\square$
 
 Example $3$ is very powerful, as it lets us modify any ultraproduct at a finite (or more generally, at a $\mathcal{U}$-small) set of entries, while keeping the resulting ultraproduct the same. For example:
 
