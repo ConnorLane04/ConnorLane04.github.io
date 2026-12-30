@@ -26,10 +26,12 @@ The coming sequels are likely going to be a pt. 2 on Selmer groups and a pt. 3 o
  2. If $S,T\in \mathcal{U}$, then $S\cap T\in \mathcal{U}$.
  3. For any $S\subseteq \mathbb{N}$, exactly one of $S$ and $\mathbb{N}\setminus S$ is in $\mathcal{U}$.
 
-Intuitively, you should think of an ultrafilter as being a list of "big" subsets of $\mathbb{N}$. Another definition, which may make this perspective more transparent, is that its a measure on $\mathbb{N}$ that takes values in $\{0,1\}$, except it only needs to be finitely additive instead of countably additive. Because of this, we say that something indexed by natural numbers happens $\mathcal{U}$-almost-always if it happens for a subset of $\mathbb{N}$ thats in $\mathcal{U}$. We also sometimes call sets in $\mathcal{U}$ "\mathcal{U}-big" and sets outside of $\mathcal{U}$ "$\mathcal{U}$-small"
+Intuitively, you should think of an ultrafilter as being a list of "big" subsets of $\mathbb{N}$. Another definition, which may make this perspective more transparent, is that its a measure on $\mathbb{N}$ that takes values in $\{0,1\}$, except it only needs to be finitely additive instead of countably additive. Because of this, we say that something indexed by natural numbers happens $\mathcal{U}$-almost-always if it happens for a subset of $\mathbb{N}$ thats in $\mathcal{U}$. We also sometimes call sets in $\mathcal{U}$ "$\mathcal{U}$-big" and sets outside of $\mathcal{U}$ "$\mathcal{U}$-small"
 
 **Example**: choose $a\in \mathbb{N}$. Then there is an ultrafilter $\mathcal{U}_a$, called the principle ultrafilter for $a$, given by
+
 $$\mathcal{U}_a=\{S\subseteq \mathbb{N}|a\in S\}.$$
+
 Principle ultrafilters are nice[^2], but they're also kind of boring. So the natural question is whether there are other ultrafilters. This is a surprisingly subtle question, but the answer is yes as long as you allow for the axiom of choice. The following theorem is far from the most you can say, but it is good enough for us
 
 **Proposition**: There exists a nonprincipal ultrafilter $\mathcal{U}$. It contains every cofinite subset of $\mathbb{N}$.
@@ -52,7 +54,7 @@ We give some examples of how ultraproducts behave. All of these are special case
 
 **Example 2:** If $G_i$ is a family of groups, then $\prod G_i/\mathcal{U}$ is a group.
 
-*Proof.* We know that their regular product $\prod G_i$ is a group, so it suffices to check that the set $\[1\]\_{\mathcal{U}}=$ $\{g=(g_0,g_1,\dots)\in \prod G_i:g\sim_{\mathcal{U}} (1,1,\dots) \}$ is a normal subgroup. By definition, $[1]$ is the set of elements $(g_0,g_1,\dots)$ of $\prod G_i$ such that $g_i=1$ $\mathcal{U}$-almost-always. Clearly $1\in [1]$, and if we have $g,h\in [1]$, then $g_i=1$ $\mathcal{U}$-almost-always and $h_i=1$ $\mathcal{U}$-almost always, so the intersection of these sets, $\{i:g_i=h_i=1\}$ is also in $\mathcal{U}$. The set $\{i:g_ih_i=1\}$ contains this set, so therefore is also in $\mathcal{U}$, and therefore is in $\mathcal{U}$, so $gh\in [1]$. We leave checking normality as an exercise. $\square$
+*Proof.* We know that their regular product $\prod G_i$ is a group, so it suffices to check that the set $$\[1\]\_{\mathcal{U}}=\{g=(g_0,g_1,\dots)\in \prod G_i:g\sim_{\mathcal{U}} (1,1,\dots) \}$$ is a normal subgroup. By definition, $[1]$ is the set of elements $(g_0,g_1,\dots)$ of $\prod G_i$ such that $g_i=1$ $\mathcal{U}$-almost-always. Clearly $1\in [1]$, and if we have $g,h\in [1]$, then $g_i=1$ $\mathcal{U}$-almost-always and $h_i=1$ $\mathcal{U}$-almost always, so the intersection of these sets, $\{i:g_i=h_i=1\}$ is also in $\mathcal{U}$. The set $\{i:g_ih_i=1\}$ contains this set, so therefore is also in $\mathcal{U}$, and therefore is in $\mathcal{U}$, so $gh\in [1]$. We leave checking normality as an exercise. $\square$
 
 **Example 3:** If $S_i$ and $T_i$ are collections of sets and $S_i=T_i$ $\mathcal{U}$-almost-always, then $\prod S_i/\mathcal{U}=\prod T_i/\mathcal{U}$.
 
