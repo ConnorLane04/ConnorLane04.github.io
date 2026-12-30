@@ -1,3 +1,10 @@
+---
+layout: post
+title:  "Ultraprimes and BSD part 1"
+date:   2026-12-30 00:00:00 -0400
+categories: Galois-Cohomology
+---
+
 Iwasawa theory has recently seen an invention coming from a somewhat unexpected source: model theory. The concept goes by the name *ultraprime*, and they were first introduced in a 2021 paper of Sweeting [Swe21], inspired by ideas of Scholze [Sch18]. At first, all they did was simplify certain arguments, though since then they have been used by Loeffler-Zerbes [LZ25] and Angurel [Ang27] to overcome technical issues. 
 
 Discussing these technical improvements is not really fit for a blog post with a target audience of "general number theorist", so instead I want to use them to present a streamlined proof of analytic rank 0 BSD.[^1] In particular, we will prove the following
