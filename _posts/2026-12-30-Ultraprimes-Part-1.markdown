@@ -28,11 +28,11 @@ The coming sequels are likely going to be a pt. 2 on Selmer groups and a pt. 3 o
 
 Intuitively, you should think of an ultrafilter as being a list of "big" subsets of $\mathbb{N}$. Another definition, which may make this perspective more transparent, is that its a measure on $\mathbb{N}$ that takes values in $$\{0,1\}$$, except it only needs to be finitely additive instead of countably additive. Because of this, we say that something indexed by natural numbers happens $\mathcal{U}$-almost-always if it happens for a subset of $\mathbb{N}$ thats in $\mathcal{U}$. We also sometimes call sets in $\mathcal{U}$ "$\mathcal{U}$-big" and sets outside of $\mathcal{U}$ "$\mathcal{U}$-small"
 
-**Example**: choose $a\in \mathbb{N}$. Then there is an ultrafilter $\mathcal{U}_a$, called the principle ultrafilter for $a$, given by
+**Example**: choose $a\in \mathbb{N}$. Then there is an ultrafilter $\mathcal{U}_a$, called the principal ultrafilter for $a$, given by
 
 $$\mathcal{U}_a=\{S\subseteq \mathbb{N}|a\in S\}.$$
 
-Principle ultrafilters are nice[^2], but they're also kind of boring. So the natural question is whether there are other ultrafilters. This is a surprisingly subtle question, but the answer is yes as long as you allow for the axiom of choice. The following theorem is far from the most you can say, but it is good enough for us
+principal ultrafilters are nice[^2], but they're also kind of boring. So the natural question is whether there are other ultrafilters. This is a surprisingly subtle question, but the answer is yes as long as you allow for the axiom of choice. The following theorem is far from the most you can say, but it is good enough for us
 
 **Proposition**: There exists a nonprincipal ultrafilter $\mathcal{U}$. It contains every cofinite subset of $\mathbb{N}$.
 
