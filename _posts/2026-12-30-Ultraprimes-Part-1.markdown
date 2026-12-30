@@ -146,7 +146,7 @@ That was a lot of yapping, but what will we need to do our proof of BSD? Not muc
 
 - If $\mathsf{q}$ is an ultraprime and $V$ is a Galois module, there is a group $H^1(K_{\mathsf {q}},V)$. It can be computed using group cohomology for $G_{\mathsf{q}}$, acting on $V$ via the map $G_{\mathsf{q}}\to G_K\to \text{Aut}(V)$.
 - If $\mathsf{S}$ a set of ultraprimes and $V$ is a Galois module, there is a group $H^1_{\text{cts}}(K_{\mathsf{S}}/K,V)$.
-- There is a localization map $H^1_{\text{cts}}(K_{\mathsf{S}}/K,V)\to H^1 (K_{\mathsf{q}},V)$
+- There is a localization map $H^1(K_{\mathsf{S}}/K,V)\to H^1 (K_{\mathsf{q}},V)$
 - All of these constructions agree with classical constructions when $\mathsf{q}$ is a constant ultraprime.
 
 The resulting theory of ultraprime cohomology is as simple as, if not simpler than, regular primes. All of these groups act basically the same as their finite prime counterparts, with the simplification that nonconstant ultraprimes act as if they have residue characteristic $0$. So there's no wild ramification to worry about there! Moreover, there are way more ultraprimes than there are classical primes. This makes this machinery extremely useful for cases where we need to find primes with controlled behavior, which is exactly the way we will use them in our proof of BSD.
