@@ -46,7 +46,7 @@ Ultrafilters allow us to make quite a general construction called an ultraproduc
 
 $$\prod_{i=0}^\infty S_i /\mathcal{U}$$
 
-This is a quotient of $\prod_{i=0}^\infty S_i$ by the equivalence relation that $(s_0,s_1,\dots)\sim_{\mathcal{U}}(t_0,t_1,\dots)$ if the set $$\{i|s_i=t_i\}$$ is in $\mathcal{U}$.
+This is a quotient of $\prod_{i=0}^\infty S_i$ by the equivalence relation that $(s_0,s_1,\dots)\sim_{\mathcal{U}}(t_0,t_1,\dots)$ if the set $$\{i:s_i=t_i\}$$ is in $\mathcal{U}$.
 
 We give some examples of how ultraproducts behave. All of these are special cases of Łoś's theorem, but we won't need it's full statement for where we're going.
 
