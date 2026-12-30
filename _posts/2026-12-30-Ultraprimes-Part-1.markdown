@@ -145,7 +145,7 @@ If $(q_i)=\mathsf{q}$ is an ultraprime and $\mathsf{S}=(S_i)$ is a finite set of
 That was a lot of yapping, but what will we need to do our proof of BSD? Not much. We just need: 
 
 - If $\mathsf{q}$ is an ultraprime and $V$ is a Galois module, there is a group $H^1(K_{\mathsf {q}},V)$. It can be computed using group cohomology for $G_{\mathsf{q}}$, acting on $V$ via the map $G_{\mathsf{q}}\to G_K\to \text{Aut}(V)$.
-- If $\mathsf{S}$ a set of ultraprimes and $V$ is a Galois module, there is a group $H^1_{\text{cts}}(K_{\mathsf{S}}/K,V)$.
+- If $\mathsf{S}$ a set of ultraprimes and $V$ is a Galois module, there is a group $H^1(K_{\mathsf{S}}/K,V)$.
 - There is a localization map $H^1(K_{\mathsf{S}}/K,V)\to H^1 (K_{\mathsf{q}},V)$
 - All of these constructions agree with classical constructions when $\mathsf{q}$ is a constant ultraprime.
 
