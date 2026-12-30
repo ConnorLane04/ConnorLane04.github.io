@@ -36,7 +36,7 @@ Principle ultrafilters are nice[^2], but they're also kind of boring. So the nat
 
 **Proposition**: There exists a nonprincipal ultrafilter $\mathcal{U}$. It contains every cofinite subset of $\mathbb{N}$.
 
-**Proof** (sketch): We use Zorn's lemma. You can consider the poset of all subsets of $\mathbb{N}$ that satisfy conditions (1) and (2) in the definition of ultrafilter and also contain every cofinite subset. You prove it satisfies the conditions of Zorn's lemma (this isn't so bad: its nonempty because the set of all cofinite subsets is in it, and we have upper bounds for all chains by taking unions.) You can also show that any maximal element is an ultrafilter. $\square$
+**Proof** (sketch): We use Zorn's lemma. You can consider the poset of all subsets of $\mathbb{N}$ that satisfy conditions (2) and (3) in the definition of ultrafilter and also contain every cofinite subset. You prove it satisfies the conditions of Zorn's lemma (this isn't so bad: its nonempty because the set of all cofinite subsets is in it, and we have upper bounds for all chains by taking unions.) You can also show that any maximal element is an ultrafilter. $\square$
 
 From now on, every ultrafilter we work with will be a nonprincipal ultrafilter.
 
