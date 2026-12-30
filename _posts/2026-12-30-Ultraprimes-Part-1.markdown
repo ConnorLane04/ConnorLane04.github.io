@@ -156,8 +156,8 @@ The resulting theory of ultraprime cohomology is as simple as, if not simpler th
 [LZ26] Loeffler, David and Zerbes, Sarah. "Ultra-Kolyvagin systems and non-ordinary Selmer groups" (2025)
 [Ang27] this isn't actually online yet but he explained it at a conference
 
-[^1] you can tell I didn't use AI to write this because they won't let you ask about elliptic curves
+[^1]: you can tell I didn't use AI to write this because they won't let you ask about elliptic curves
 
-[^2] or maybe not. Some say they cause dictatorships
+[^2]: or maybe not. Some say they cause dictatorships
 
-[^3] What cannot be done, it seems, is prove the definitions are equivalent. They agree for $H^1$, but for $H^2$ they differ, and I don't know which one is correct. Luckily, we only care about $H^1$ for where we're going, so its fine right now. However further developments in ultraprimes will need to answer this question, as certain tools in Iwasawa theory like Selmer complexes do require us to have good definitions for $H^2$.
+[^3]: What cannot be done, it seems, is prove the definitions are equivalent. They agree for $H^1$, but for $H^2$ they differ, and I don't know which one is correct. Luckily, we only care about $H^1$ for where we're going, so its fine right now. However further developments in ultraprimes will need to answer this question, as certain tools in Iwasawa theory like Selmer complexes do require us to have good definitions for $H^2$.
